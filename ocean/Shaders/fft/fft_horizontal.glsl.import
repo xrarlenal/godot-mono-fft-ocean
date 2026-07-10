@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://cmlux66g0ho2b"
+path="res://.godot/imported/fft_horizontal.glsl-734400b8c83bf209507565c7511aba6a.res"
+
+[deps]
+
+source_file="res://ocean/Shaders/fft/fft_horizontal.glsl"
+dest_files=["res://.godot/imported/fft_horizontal.glsl-734400b8c83bf209507565c7511aba6a.res"]
+
+[params]
+

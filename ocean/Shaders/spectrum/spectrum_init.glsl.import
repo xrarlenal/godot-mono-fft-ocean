@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bwavanqd5ba23"
+path="res://.godot/imported/spectrum_init.glsl-a99297b2ee1dc1a133a028fcb7d8821d.res"
+
+[deps]
+
+source_file="res://ocean/Shaders/spectrum/spectrum_init.glsl"
+dest_files=["res://.godot/imported/spectrum_init.glsl-a99297b2ee1dc1a133a028fcb7d8821d.res"]
+
+[params]
+

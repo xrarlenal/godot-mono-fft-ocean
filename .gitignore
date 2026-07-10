@@ -1,0 +1,23 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot Mono build outputs
+.mono/
+bin/
+obj/
+*.csproj.user
+
+# IDE
+.vs/
+.vscode/
+*.swp
+*.sln.docstates
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Claude Code - include these for multi-device sync
+# .claude/ is INCLUDED in git (not ignored)
+# This enables sharing project memory, plans, and settings across devices

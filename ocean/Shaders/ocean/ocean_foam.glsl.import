@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://xsfdxvr2l1je"
+path="res://.godot/imported/ocean_foam.glsl-cebc68ddf57c5f1528f9d47b65f43997.res"
+
+[deps]
+
+source_file="res://ocean/Shaders/ocean/ocean_foam.glsl"
+dest_files=["res://.godot/imported/ocean_foam.glsl-cebc68ddf57c5f1528f9d47b65f43997.res"]
+
+[params]
+

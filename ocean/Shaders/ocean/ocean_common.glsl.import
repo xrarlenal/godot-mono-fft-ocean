@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bhcy70dcsdonm"
+path="res://.godot/imported/ocean_common.glsl-6893cca63fada6ce554ad43d4e028343.res"
+
+[deps]
+
+source_file="res://ocean/Shaders/ocean/ocean_common.glsl"
+dest_files=["res://.godot/imported/ocean_common.glsl-6893cca63fada6ce554ad43d4e028343.res"]
+
+[params]
+

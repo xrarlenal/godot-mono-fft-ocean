@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bmyyeo3m1qkpn"
+path="res://.godot/imported/ocean_vertex.glsl-af8b19d19f77ab9081ae7d1e17528192.res"
+
+[deps]
+
+source_file="res://ocean/Shaders/ocean/ocean_vertex.glsl"
+dest_files=["res://.godot/imported/ocean_vertex.glsl-af8b19d19f77ab9081ae7d1e17528192.res"]
+
+[params]
+

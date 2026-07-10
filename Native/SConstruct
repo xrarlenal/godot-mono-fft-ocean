@@ -1,0 +1,35 @@
+#!/usr/bin/env python
+# SConstruct for godot-cpp ocean plugin
+# Build with: scons platform=windows target=template_release
+#
+# Prerequisites:
+#   - godot-cpp repository cloned as a sibling directory or submodule
+#   - Python 3.x with SCons installed
+#
+# This is a reserved skeleton for future native performance-critical code.
+# Not required for the MVP - all MVP functionality is in C# + GPU compute shaders.
+
+import os
+import sys
+
+env = SConscript("godot-cpp/SConstruct")
+
+# Add source files
+env.Append(CPPPATH=["src/", "include/"])
+sources = Glob("src/*.cpp")
+sources += Glob("src/**/*.cpp")
+
+library_name = "godot_ocean_plugin"
+
+if env["platform"] == "windows":
+    library = env.SharedLibrary(
+        f"bin/{library_name}{env['suffix']}.{env['SHLIBSUFFIX']}",
+        source=sources,
+    )
+else:
+    library = env.SharedLibrary(
+        f"bin/{library_name}{env['suffix']}{env['SHLIBSUFFIX']}",
+        source=sources,
+    )
+
+Default(library)

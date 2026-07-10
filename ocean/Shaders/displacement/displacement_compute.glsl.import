@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bcu6nb2cblpbt"
+path="res://.godot/imported/displacement_compute.glsl-fcad00dbcf16ce7e7af2960f3541b504.res"
+
+[deps]
+
+source_file="res://ocean/Shaders/displacement/displacement_compute.glsl"
+dest_files=["res://.godot/imported/displacement_compute.glsl-fcad00dbcf16ce7e7af2960f3541b504.res"]
+
+[params]
+

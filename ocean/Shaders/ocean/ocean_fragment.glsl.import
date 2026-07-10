@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://55bevrdcwyll"
+path="res://.godot/imported/ocean_fragment.glsl-f559fe7ffc773b000953aa24ce2c0f70.res"
+
+[deps]
+
+source_file="res://ocean/Shaders/ocean/ocean_fragment.glsl"
+dest_files=["res://.godot/imported/ocean_fragment.glsl-f559fe7ffc773b000953aa24ce2c0f70.res"]
+
+[params]
+
